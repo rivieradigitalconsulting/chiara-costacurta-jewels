@@ -41,7 +41,7 @@
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/Banner_Mobile_PDP_5cc19a1d-424a-42db-ab6b-f64f1a41f9b0.png",
+            "image": "shopify://shop_images/pexels-esther-29695406.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -56,11 +56,11 @@
         "cta_ACkUjb": {
           "type": "cta",
           "settings": {
-            "index": 6,
+            "index": 4,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/2_61acb67b-5581-4214-9c61-9a18b0dc573e.png",
+            "image": "shopify://shop_images/pexels-blanco-studio-2147970603-29928188.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -75,11 +75,11 @@
         "cta_txXeEJ": {
           "type": "cta",
           "settings": {
-            "index": 24,
+            "index": 7,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/instagram-image-9a7e3267-18af-451f-9720-f27aa9ccdc1e.jpg",
+            "image": "shopify://shop_images/pexels-alleksana-15173509.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -94,11 +94,11 @@
         "cta_4CetNK": {
           "type": "cta",
           "settings": {
-            "index": 13,
+            "index": 9,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/7_9f388703-fda6-4ada-917c-be80539a2fb6.png",
+            "image": "shopify://shop_images/pexels-matreding-28588372.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -110,14 +110,33 @@
             "btn_icon": false
           }
         },
-        "cta_UdUXJy": {
+        "cta_qgrmnV": {
           "type": "cta",
           "settings": {
-            "index": 20,
+            "index": 15,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/instagram-image-2f118515-5302-4547-bed9-0412f4f9fdee.jpg",
+            "image": "shopify://shop_images/renee-verberne-SeinNCxzbok-unsplash.jpg",
+            "image_ratio": "inherit",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "heading": "",
+            "text": "",
+            "btn_url": "",
+            "btn_label": "",
+            "btn_style": "primary",
+            "btn_icon": false
+          }
+        },
+        "cta_UdUXJy": {
+          "type": "cta",
+          "settings": {
+            "index": 11,
+            "color_scheme": "scheme-1",
+            "card_vertical_text_alignment": "bottom",
+            "card_text_alignment": "left",
+            "image": "shopify://shop_images/jacques-dillies-9UFbTQiDgKI-unsplash.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -135,6 +154,7 @@
         "cta_ACkUjb",
         "cta_txXeEJ",
         "cta_4CetNK",
+        "cta_qgrmnV",
         "cta_UdUXJy"
       ],
       "custom_css": [
