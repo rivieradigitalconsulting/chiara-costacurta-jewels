@@ -34,14 +34,33 @@
     "product-grid": {
       "type": "main-collection-product-grid",
       "blocks": {
-        "cta_R4RCEC": {
+        "cta_MknjY9": {
           "type": "cta",
           "settings": {
-            "index": 2,
+            "index": 1,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/Banner_Mobile_PDP_5cc19a1d-424a-42db-ab6b-f64f1a41f9b0.png",
+            "image": "shopify://shop_images/IMG_2830.jpg",
+            "image_ratio": "inherit",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "heading": "",
+            "text": "",
+            "btn_url": "",
+            "btn_label": "",
+            "btn_style": "primary",
+            "btn_icon": false
+          }
+        },
+        "cta_R4RCEC": {
+          "type": "cta",
+          "settings": {
+            "index": 20,
+            "color_scheme": "scheme-1",
+            "card_vertical_text_alignment": "bottom",
+            "card_text_alignment": "left",
+            "image": "shopify://shop_images/IMG_6854_c3ad8819-ffdd-44ed-96ad-91b1db55d2f1.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -53,17 +72,17 @@
             "btn_icon": false
           }
         },
-        "cta_ACkUjb": {
+        "cta_66qTc6": {
           "type": "cta",
           "settings": {
-            "index": 6,
+            "index": 14,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/2_61acb67b-5581-4214-9c61-9a18b0dc573e.png",
+            "image": "shopify://shop_images/150E2DC5-6F75-4F1F-A7F6-4F36B1F33056.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
-            "overlay_opacity": 0,
+            "overlay_opacity": 20,
             "heading": "",
             "text": "",
             "btn_url": "",
@@ -75,11 +94,11 @@
         "cta_txXeEJ": {
           "type": "cta",
           "settings": {
-            "index": 24,
+            "index": 7,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/instagram-image-9a7e3267-18af-451f-9720-f27aa9ccdc1e.jpg",
+            "image": "shopify://shop_images/9AB6072C-6E62-471F-96DA-3C6CC317A495.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -94,30 +113,11 @@
         "cta_4CetNK": {
           "type": "cta",
           "settings": {
-            "index": 13,
+            "index": 24,
             "color_scheme": "scheme-1",
             "card_vertical_text_alignment": "bottom",
             "card_text_alignment": "left",
-            "image": "shopify://shop_images/7_9f388703-fda6-4ada-917c-be80539a2fb6.png",
-            "image_ratio": "inherit",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0,
-            "heading": "",
-            "text": "",
-            "btn_url": "",
-            "btn_label": "",
-            "btn_style": "primary",
-            "btn_icon": false
-          }
-        },
-        "cta_UdUXJy": {
-          "type": "cta",
-          "settings": {
-            "index": 20,
-            "color_scheme": "scheme-1",
-            "card_vertical_text_alignment": "bottom",
-            "card_text_alignment": "left",
-            "image": "shopify://shop_images/instagram-image-2f118515-5302-4547-bed9-0412f4f9fdee.jpg",
+            "image": "shopify://shop_images/4E0BA45B-898E-4FE3-88F0-6C05EFCC5F82.jpg",
             "image_ratio": "inherit",
             "overlay_color": "#000000",
             "overlay_opacity": 0,
@@ -131,11 +131,11 @@
         }
       },
       "block_order": [
+        "cta_MknjY9",
         "cta_R4RCEC",
-        "cta_ACkUjb",
+        "cta_66qTc6",
         "cta_txXeEJ",
-        "cta_4CetNK",
-        "cta_UdUXJy"
+        "cta_4CetNK"
       ],
       "custom_css": [
         "label {font-size: 14px;}",
