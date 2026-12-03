@@ -6,3 +6,6 @@
 
 /* --- Quick buy: pulsante Shop Pay / pagamento rapido con angoli squadrati --- */
 .shopify-payment-button{--shopify-accelerated-checkout-button-border-radius:0}
+
+/* --- Quick buy: "Aggiungi al carrello" resta scuro (sfondo #1d1d1d, testo bianco) --- */
+.m-product-form__submit.a-btn--secondary{background-color:#1d1d1d;border-color:#1d1d1d;color:#fff}
