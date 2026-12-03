@@ -82,7 +82,8 @@
         }
       </script>
     {%- endif -%}
-  </head>
+  {{ 'custom.css' | asset_url | stylesheet_tag }}
+</head>
 
   {%- assign requested_page_type = request.page_type | handle -%}
 
