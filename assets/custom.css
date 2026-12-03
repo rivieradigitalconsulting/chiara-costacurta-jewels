@@ -1,2 +1,8 @@
+/* ===== custom.css — Chiara Costacurta ===== */
+/* Una sezione per tema: titolo + regole sotto. */
+
+/* --- Quick buy: nasconde "Altre opzioni di pagamento" in pagina prodotto --- */
 .m-product-form .shopify-payment-button__more-options,more-payment-options-link{display:none!important}
+
+/* --- Quick buy: pulsante Shop Pay / pagamento rapido con angoli squadrati --- */
 .shopify-payment-button{--shopify-accelerated-checkout-button-border-radius:0}
