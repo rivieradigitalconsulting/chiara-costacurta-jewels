@@ -29,6 +29,13 @@
             "link": ""
           }
         },
+        "announcement_EddUPE": {
+          "type": "announcement",
+          "settings": {
+            "title": "Da 500 € scegli il tuo regalo nel carrello",
+            "link": ""
+          }
+        },
         "announcement_qxEedt": {
           "type": "announcement",
           "disabled": true,
@@ -41,6 +48,7 @@
       "block_order": [
         "announcement_d9hCLT",
         "announcement-block-1",
+        "announcement_EddUPE",
         "announcement_qxEedt"
       ],
       "custom_css": [
