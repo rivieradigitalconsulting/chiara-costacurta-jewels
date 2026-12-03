@@ -9,3 +9,6 @@
 
 /* --- Quick buy: "Aggiungi al carrello" resta scuro (sfondo #1d1d1d, testo bianco) --- */
 .m-product-form__submit.a-btn--secondary{background-color:#1d1d1d;border-color:#1d1d1d;color:#fff}
+
+/* --- Barra sticky "Aggiungi al carrello" (desktop e mobile): sfondo #1d1d1d, testo bianco --- */
+.m-action-bar__button.a-btn--secondary{background-color:#1d1d1d;border-color:#1d1d1d;color:#fff}
