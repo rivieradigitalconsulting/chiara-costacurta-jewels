@@ -501,7 +501,27 @@
           },
           "ship_separately": {
             "many": "ship them separately"
+          },
+          "select_location_or_remove_items": {
+            "many": "Select another pickup location or remove them."
+          },
+          "ship_items_separately": {
+            "many": "Ship the items separately"
+          },
+          "select_location_or_ship_separately": {
+            "many": "Select another pickup location or ship them separately."
           }
+        },
+        "bundle_removal_modal": {
+          "message": {
+            "many": "{{items}} are part of {{bundle}}. The bundle items will also be removed."
+          }
+        },
+        "available_item_count": {
+          "many": "%{available} items available on %{count}"
+        },
+        "available_of_item_count": {
+          "many": "%{available} out of %{count} items"
         }
       },
       "split_delivery": {
