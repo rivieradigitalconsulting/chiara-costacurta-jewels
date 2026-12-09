@@ -25,8 +25,8 @@
             "content_alignment": "center",
             "overlay_color": "#1d1d1d",
             "overlay_opacity": 0,
-            "image_1": "shopify://shop_images/Chira_costacurta_home_2.jpg",
-            "mobile_image_1": "shopify://shop_images/IMG_4063.jpg",
+            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_01_2.jpg",
+            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_01_1.jpg",
             "image_ratio": "1x1",
             "title": "",
             "caption_size": "h5",
@@ -35,8 +35,8 @@
             "convert_to_h1": false,
             "text": "",
             "text_size": "body-fs-sm",
-            "btn_label": "Scopri la selezione Idee Regalo",
-            "btn_url": "shopify://collections/idee-regalo",
+            "btn_label": "Esplora la collezione Victoria",
+            "btn_url": "shopify://collections/victoria",
             "btn_style": "line",
             "btn_icon": true
           }
@@ -54,8 +54,8 @@
             "content_alignment": "center",
             "overlay_color": "#1d1d1d",
             "overlay_opacity": 0,
-            "image_1": "shopify://shop_images/Homepage_Desktop.png",
-            "mobile_image_1": "shopify://shop_images/Chira_costacurta_home_1.jpg",
+            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_02_1.jpg",
+            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_02_2.jpg",
             "image_ratio": "1x1",
             "title": "",
             "caption_size": "h5",
@@ -64,8 +64,37 @@
             "convert_to_h1": false,
             "text": "",
             "text_size": "body-fs-sm",
-            "btn_label": "Scopri la selezione Idee Regalo",
+            "btn_label": "Scopri le nostre Idee Regalo",
             "btn_url": "shopify://collections/idee-regalo",
+            "btn_style": "line",
+            "btn_icon": true
+          }
+        },
+        "slide_y6iBLC": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "scheme-2",
+            "block_width": "page-width",
+            "background_media_size": "full-width",
+            "background_media_position": "left",
+            "column_width": 6,
+            "vertical_content_position": "bottom",
+            "content_position": "center",
+            "content_alignment": "center",
+            "overlay_color": "#1d1d1d",
+            "overlay_opacity": 10,
+            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_03_98fd807c-1cdf-407b-9e95-2d2bc104c757.jpg",
+            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_03.jpg",
+            "image_ratio": "1x1",
+            "title": "",
+            "caption_size": "h5",
+            "heading": "",
+            "heading_size": "h3",
+            "convert_to_h1": false,
+            "text": "",
+            "text_size": "body-fs-sm",
+            "btn_label": "Esprimi un Desiderio",
+            "btn_url": "shopify://collections/make-a-wish",
             "btn_style": "line",
             "btn_icon": true
           }
@@ -73,7 +102,8 @@
       },
       "block_order": [
         "slide",
-        "slide_xkkLTe"
+        "slide_xkkLTe",
+        "slide_y6iBLC"
       ],
       "custom_css": [
         "a {font-size: 14px;}",
