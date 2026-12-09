@@ -468,7 +468,7 @@
         "content_position": "center",
         "content_alignment": "center",
         "overlay_color": "#000000",
-        "overlay_opacity": 10,
+        "overlay_opacity": 0,
         "image": "shopify://shop_images/Homepage_Desktop_bridal.png"
       }
     },
