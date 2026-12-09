@@ -426,21 +426,9 @@
             "block_spacing_bottom_desktop": 15,
             "block_spacing_top_mobile": 0,
             "block_spacing_bottom_mobile": 15,
-            "heading": "Collezione Bridal",
+            "heading": "Pietre Laviche",
             "heading_size": "h3",
             "convert_to_h1": false
-          }
-        },
-        "paragraph_TeirUh": {
-          "type": "paragraph",
-          "disabled": true,
-          "settings": {
-            "block_spacing_top_desktop": 5,
-            "block_spacing_bottom_desktop": 0,
-            "block_spacing_top_mobile": 5,
-            "block_spacing_bottom_mobile": 0,
-            "text": "<p>Lorem Ipsum Dolor Sit Amet.</p>",
-            "text_size": "body-fs-sm"
           }
         },
         "button_MDtMYn": {
@@ -451,7 +439,7 @@
             "block_spacing_top_mobile": 0,
             "block_spacing_bottom_mobile": 30,
             "btn_label": "Scopri i dettagli",
-            "btn_url": "shopify://collections/chiara-costacurta-x-antonio-riva",
+            "btn_url": "shopify://collections/pietre-laviche",
             "btn_style": "tertiary",
             "btn_icon": false
           }
@@ -459,7 +447,6 @@
       },
       "block_order": [
         "heading_DYFAGp",
-        "paragraph_TeirUh",
         "button_MDtMYn"
       ],
       "custom_css": [
@@ -482,7 +469,7 @@
         "content_alignment": "center",
         "overlay_color": "#000000",
         "overlay_opacity": 10,
-        "image": "shopify://shop_images/bridal.jpg"
+        "image": "shopify://shop_images/Homepage_Desktop_bridla.png"
       }
     },
     "featured_collection_NJtEpV": {
