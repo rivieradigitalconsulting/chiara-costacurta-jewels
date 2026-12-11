@@ -114,6 +114,16 @@
             "show_tax_message": false
           }
         },
+        "custom_liquid_XxxWVM": {
+          "type": "custom_liquid",
+          "settings": {
+            "block_spacing_top_desktop": 20,
+            "block_spacing_bottom_desktop": 20,
+            "block_spacing_top_mobile": 0,
+            "block_spacing_bottom_mobile": 30,
+            "custom_liquid": "{%- assign cc_today = 'now' | date: '%Y%m%d' | plus: 0 -%}\n{%- if cc_today <= 20261217 -%}\n<style>\n.cc-xmas{position:relative;overflow:hidden;margin:16px 0;padding:14px 18px;background:#5c1526;color:#f6efe6;font-family:inherit;box-shadow:inset 0 0 0 1px rgba(214,181,126,.45)}\n.cc-xmas__title{position:relative;z-index:1;margin:0;font-size:12px;line-height:1.4;letter-spacing:1.68px;text-transform:uppercase;font-weight:400}\n.cc-xmas__text{position:relative;z-index:1;margin:4px 0 0;font-size:13px;line-height:1.4;font-weight:300;opacity:.9}\n.cc-xmas__bow{position:absolute;top:0;height:auto;opacity:0;pointer-events:none;animation:cc-xmas-fall linear infinite}\n@keyframes cc-xmas-fall{0%{transform:translate3d(0,-20px,0) rotate(-12deg);opacity:0}15%{opacity:.75}50%{transform:translate3d(6px,32px,0) rotate(10deg)}85%{opacity:.75}100%{transform:translate3d(-4px,80px,0) rotate(-8deg);opacity:0}}\n@media (prefers-reduced-motion:reduce){.cc-xmas__bow{animation:none;opacity:.5;top:50%}}\n</style>\n<div class=\"cc-xmas\" role=\"note\">\n  <svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><symbol id=\"cc-xmas-bow\" viewBox=\"0 0 24 16\"><path fill=\"currentColor\" d=\"M12 7C9 1 1 1 1 5s8 5 11 2Zm0 0c3-6 11-6 11-2s-8 5-11 2Z\"/><rect x=\"10\" y=\"5.5\" width=\"4\" height=\"4\" rx=\"1\" fill=\"currentColor\"/><path d=\"m11 9.5-3 5.5m5-5.5 3 5.5\" stroke=\"currentColor\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"/></symbol></svg>\n  {%- for i in (0..8) -%}\n    {%- assign m = i | modulo: 3 -%}\n    {%- assign left = i | times: 11 | plus: 2 -%}\n    {%- assign size = m | times: 2 | plus: 12 -%}\n    {%- assign dur = m | times: 1.5 | plus: 6 -%}\n    {%- assign delay = i | times: 0.8 -%}\n    {%- assign odd = i | modulo: 2 -%}\n    <svg class=\"cc-xmas__bow\" aria-hidden=\"true\" viewBox=\"0 0 24 16\" style=\"left:{{ left }}%;width:{{ size }}px;color:{% if odd == 1 %}#d6b57e{% else %}#f1e3d0{% endif %};animation-duration:{{ dur }}s;animation-delay:-{{ delay }}s\"><use href=\"#cc-xmas-bow\"/></svg>\n  {%- endfor -%}\n  {%- if request.locale.iso_code == 'it' -%}\n    <p class=\"cc-xmas__title\">Consegna garantita entro Natale</p>\n    <p class=\"cc-xmas__text\">Per gli ordini effettuati entro il 17 dicembre.</p>\n  {%- else -%}\n    <p class=\"cc-xmas__title\">Delivery guaranteed by Christmas</p>\n    <p class=\"cc-xmas__text\">For orders placed by 17 December.</p>\n  {%- endif -%}\n</div>\n{%- endif -%}"
+          }
+        },
         "instafeed_app_block_7GXLiw": {
           "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
           "settings": {
@@ -272,6 +282,7 @@
         "usp_eiHL4J",
         "tab_2",
         "price",
+        "custom_liquid_XxxWVM",
         "instafeed_app_block_7GXLiw",
         "variant_metafield_GafxBg",
         "variant_picker",
