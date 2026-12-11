@@ -14,10 +14,17 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_nNMjqy": {
+          "type": "announcement",
+          "settings": {
+            "title": "Ordina entro il 17.12: la consegna è garantita entro Natale.",
+            "link": ""
+          }
+        },
         "announcement_d9hCLT": {
           "type": "announcement",
           "settings": {
-            "title": "<u>10% di benvenuto sul primo ordine. Iscriviti alla Newsletter</u>",
+            "title": "10% di benvenuto sul primo ordine. Iscriviti alla Newsletter",
             "link": "#newsletter"
           }
         },
@@ -46,6 +53,7 @@
         }
       },
       "block_order": [
+        "announcement_nNMjqy",
         "announcement_d9hCLT",
         "announcement-block-1",
         "announcement_EddUPE",
