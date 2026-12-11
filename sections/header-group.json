@@ -24,7 +24,7 @@
         "announcement_d9hCLT": {
           "type": "announcement",
           "settings": {
-            "title": "10% di benvenuto sul primo ordine. Iscriviti alla Newsletter",
+            "title": "<u>10% di benvenuto sul primo ordine. Iscriviti alla Newsletter</u>",
             "link": "#newsletter"
           }
         },
