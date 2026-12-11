@@ -1026,6 +1026,9 @@
           },
           "heading": {
             "many": "Products not available"
+          },
+          "heading_no_cart": {
+            "many": "Items not available"
           }
         },
         "item_count": {
