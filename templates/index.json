@@ -262,62 +262,6 @@
         "pagination": true
       }
     },
-    "banner_M4yQRt": {
-      "type": "banner",
-      "blocks": {
-        "heading_Hm3DJY": {
-          "type": "heading",
-          "settings": {
-            "block_spacing_top_desktop": 0,
-            "block_spacing_bottom_desktop": 15,
-            "block_spacing_top_mobile": 0,
-            "block_spacing_bottom_mobile": 15,
-            "heading": "Day to Night",
-            "heading_size": "h3",
-            "convert_to_h1": false
-          }
-        },
-        "button_wXLf8E": {
-          "type": "button",
-          "settings": {
-            "block_spacing_top_desktop": 0,
-            "block_spacing_bottom_desktop": 30,
-            "block_spacing_top_mobile": 0,
-            "block_spacing_bottom_mobile": 30,
-            "btn_label": "Vai alla selezione",
-            "btn_url": "shopify://collections/day-to-night",
-            "btn_style": "tertiary",
-            "btn_icon": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_Hm3DJY",
-        "button_wXLf8E"
-      ],
-      "custom_css": [
-        "span {font-size: 14px;}"
-      ],
-      "name": "t:banner.presets.banner.name",
-      "settings": {
-        "section_id": "",
-        "section_padding_top_desktop": 0,
-        "section_padding_bottom_desktop": 0,
-        "section_padding_top_mobile": 0,
-        "section_padding_bottom_mobile": 5,
-        "invert_navigation_color": true,
-        "color_scheme": "",
-        "section_width": "page-width",
-        "section_height": "medium",
-        "column_width": 8,
-        "vertical_content_position": "bottom",
-        "content_position": "center",
-        "content_alignment": "center",
-        "overlay_color": "#000000",
-        "overlay_opacity": 10,
-        "image": "shopify://shop_images/DAY_TO_NIGHT.png"
-      }
-    },
     "banner_AxrxUC": {
       "type": "banner",
       "blocks": {
@@ -510,6 +454,62 @@
         "btn_url": "shopify://collections/pietre-laviche",
         "btn_style": "line",
         "btn_icon": true
+      }
+    },
+    "banner_M4yQRt": {
+      "type": "banner",
+      "blocks": {
+        "heading_Hm3DJY": {
+          "type": "heading",
+          "settings": {
+            "block_spacing_top_desktop": 0,
+            "block_spacing_bottom_desktop": 15,
+            "block_spacing_top_mobile": 0,
+            "block_spacing_bottom_mobile": 15,
+            "heading": "Day to Night",
+            "heading_size": "h3",
+            "convert_to_h1": false
+          }
+        },
+        "button_wXLf8E": {
+          "type": "button",
+          "settings": {
+            "block_spacing_top_desktop": 0,
+            "block_spacing_bottom_desktop": 30,
+            "block_spacing_top_mobile": 0,
+            "block_spacing_bottom_mobile": 30,
+            "btn_label": "Vai alla selezione",
+            "btn_url": "shopify://collections/day-to-night",
+            "btn_style": "tertiary",
+            "btn_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hm3DJY",
+        "button_wXLf8E"
+      ],
+      "custom_css": [
+        "span {font-size: 14px;}"
+      ],
+      "name": "t:banner.presets.banner.name",
+      "settings": {
+        "section_id": "",
+        "section_padding_top_desktop": 0,
+        "section_padding_bottom_desktop": 0,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 5,
+        "invert_navigation_color": true,
+        "color_scheme": "",
+        "section_width": "page-width",
+        "section_height": "medium",
+        "column_width": 8,
+        "vertical_content_position": "bottom",
+        "content_position": "center",
+        "content_alignment": "center",
+        "overlay_color": "#000000",
+        "overlay_opacity": 10,
+        "image": "shopify://shop_images/DAY_TO_NIGHT.png"
       }
     },
     "banner_qJTiPR": {
@@ -927,11 +927,11 @@
     "featured_collection_pJk4f3",
     "featured_collection_a7Xnrp",
     "slideshow_mGd3wx",
-    "banner_M4yQRt",
     "banner_AxrxUC",
-    "featured_collection_tTU4Kq",
     "banner_cpc4cb",
     "featured_collection_NJtEpV",
+    "banner_M4yQRt",
+    "featured_collection_tTU4Kq",
     "banner_qJTiPR",
     "banner_fBAYPw",
     "slideshow_c7yHWE",
