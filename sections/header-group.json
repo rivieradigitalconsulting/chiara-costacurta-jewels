@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_nNMjqy": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "title": "Ordina entro il 17.12: la consegna è garantita entro Natale",
             "link": ""
