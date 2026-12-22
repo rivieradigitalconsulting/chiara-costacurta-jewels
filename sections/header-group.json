@@ -25,7 +25,7 @@
         "announcement_d9hCLT": {
           "type": "announcement",
           "settings": {
-            "title": "<u>10% di benvenuto sul primo ordine. Iscriviti alla Newsletter</u>",
+            "title": "10% di benvenuto sul primo ordine. Iscriviti alla Newsletter",
             "link": "#newsletter"
           }
         },
@@ -45,10 +45,9 @@
         },
         "announcement_qxEedt": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "title": "Fino a lunedì, -15% su Idee Regalo. Scopri la nostra selezione.",
-            "link": "shopify://collections/idee-regalo"
+            "title": "Gli ordini effettuati dal 23/12 saranno presi in carico dal 11/01",
+            "link": ""
           }
         }
       },
