@@ -25,8 +25,8 @@
             "content_alignment": "center",
             "overlay_color": "#1d1d1d",
             "overlay_opacity": 0,
-            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_01_2.jpg",
-            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_01_1.jpg",
+            "image_1": "shopify://shop_images/Desktop_pc___nessun_atterraggio.jpg",
+            "mobile_image_1": "shopify://shop_images/Desktop_mobile___nessun_atterraggio.png",
             "image_ratio": "1x1",
             "title": "",
             "caption_size": "h5",
@@ -35,8 +35,8 @@
             "convert_to_h1": false,
             "text": "",
             "text_size": "body-fs-sm",
-            "btn_label": "Esplora la collezione Victoria",
-            "btn_url": "shopify://collections/victoria",
+            "btn_label": "",
+            "btn_url": "",
             "btn_style": "line",
             "btn_icon": true
           }
@@ -54,8 +54,8 @@
             "content_alignment": "center",
             "overlay_color": "#1d1d1d",
             "overlay_opacity": 0,
-            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_02_1.jpg",
-            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_02_2.jpg",
+            "image_1": "shopify://shop_images/Desktop_pc___atterraggio_Love.png",
+            "mobile_image_1": "shopify://shop_images/Desktop_mobile___atterraggio_Love.png",
             "image_ratio": "1x1",
             "title": "",
             "caption_size": "h5",
@@ -64,8 +64,8 @@
             "convert_to_h1": false,
             "text": "",
             "text_size": "body-fs-sm",
-            "btn_label": "Scopri le nostre Idee Regalo",
-            "btn_url": "shopify://collections/idee-regalo",
+            "btn_label": "Esplora la collezione Love",
+            "btn_url": "shopify://collections/love",
             "btn_style": "line",
             "btn_icon": true
           }
@@ -83,8 +83,8 @@
             "content_alignment": "center",
             "overlay_color": "#1d1d1d",
             "overlay_opacity": 10,
-            "image_1": "shopify://shop_images/chiara_costacurta_homepage_december_03_98fd807c-1cdf-407b-9e95-2d2bc104c757.jpg",
-            "mobile_image_1": "shopify://shop_images/chiara_costacurta_homepage_december_03_2.jpg",
+            "image_1": "shopify://shop_images/Desktop_pc___atterraggio_Onda.png",
+            "mobile_image_1": "shopify://shop_images/Desktop_mobile___atterraggio_Onda.png",
             "image_ratio": "1x1",
             "title": "",
             "caption_size": "h5",
@@ -93,8 +93,8 @@
             "convert_to_h1": false,
             "text": "",
             "text_size": "body-fs-sm",
-            "btn_label": "Esprimi un Desiderio",
-            "btn_url": "shopify://collections/make-a-wish",
+            "btn_label": "Esplora la collezione Onda",
+            "btn_url": "shopify://collections/onda",
             "btn_style": "line",
             "btn_icon": true
           }
@@ -115,7 +115,7 @@
         "section_padding_bottom_desktop": 0,
         "section_padding_top_mobile": 0,
         "section_padding_bottom_mobile": 0,
-        "invert_navigation_color": true,
+        "invert_navigation_color": false,
         "section_width": "page-width",
         "section_height": "large",
         "autoplay": true,
@@ -319,50 +319,6 @@
         "image": "shopify://shop_images/14_e055fe00-e81a-4d14-ae65-467c18bc6069.png"
       }
     },
-    "featured_collection_tTU4Kq": {
-      "type": "featured-collection",
-      "custom_css": [
-        "a {margin-top: 20px; font-size: 14px;}"
-      ],
-      "settings": {
-        "section_id": "",
-        "section_padding_top_desktop": 60,
-        "section_padding_bottom_desktop": 70,
-        "section_padding_top_mobile": 50,
-        "section_padding_bottom_mobile": 60,
-        "invert_navigation_color": false,
-        "color_scheme": "scheme-1",
-        "collection": "idee-regalo",
-        "product_list": [
-          "bracciale-onda-in-oro-giallo",
-          "chiara-costacurta-choker-in-oro-giallo-08ck-yg18",
-          "chiara-costacurta-ciondolo-medusa-di-pietra-lavica-08hl9-rg14d",
-          "chiara-costacurta-multipli-in-oro-rosa-e-goccia-di-diamante-02omu-rg18d",
-          "chiara-costacurta-orecchini-onda-con-oro-giallo-e-diamanti-03ond-tiyg18d",
-          "chiara-costacurta-desiderio-in-oro-giallo-con-goccia-di-diamante-02oav-yg18dd"
-        ],
-        "display_mode": "slider",
-        "product_limit": 12,
-        "columns_desktop": 3,
-        "columns_mobile": "2",
-        "column_gap_desktop": 5,
-        "row_gap_desktop": 20,
-        "column_gap_mobile": 5,
-        "row_gap_mobile": 20,
-        "section_width": "constrict",
-        "content_width": 12,
-        "content_position": "center",
-        "content_alignment": "left",
-        "heading": "Day to Night",
-        "heading_size": "h3",
-        "text": "<p>I gioielli da vivere senza programmi o regole. Scopri i dettagli.</p>",
-        "text_size": "body-fs-sm",
-        "btn_label": "Scopri di più",
-        "btn_url": "shopify://collections/day-to-night",
-        "btn_style": "line",
-        "btn_icon": true
-      }
-    },
     "banner_cpc4cb": {
       "type": "banner",
       "blocks": {
@@ -510,6 +466,50 @@
         "overlay_color": "#000000",
         "overlay_opacity": 10,
         "image": "shopify://shop_images/DAY_TO_NIGHT.png"
+      }
+    },
+    "featured_collection_tTU4Kq": {
+      "type": "featured-collection",
+      "custom_css": [
+        "a {margin-top: 20px; font-size: 14px;}"
+      ],
+      "settings": {
+        "section_id": "",
+        "section_padding_top_desktop": 60,
+        "section_padding_bottom_desktop": 70,
+        "section_padding_top_mobile": 50,
+        "section_padding_bottom_mobile": 60,
+        "invert_navigation_color": false,
+        "color_scheme": "scheme-1",
+        "collection": "idee-regalo",
+        "product_list": [
+          "bracciale-onda-in-oro-giallo",
+          "chiara-costacurta-choker-in-oro-giallo-08ck-yg18",
+          "chiara-costacurta-ciondolo-medusa-di-pietra-lavica-08hl9-rg14d",
+          "chiara-costacurta-multipli-in-oro-rosa-e-goccia-di-diamante-02omu-rg18d",
+          "chiara-costacurta-orecchini-onda-con-oro-giallo-e-diamanti-03ond-tiyg18d",
+          "chiara-costacurta-desiderio-in-oro-giallo-con-goccia-di-diamante-02oav-yg18dd"
+        ],
+        "display_mode": "slider",
+        "product_limit": 12,
+        "columns_desktop": 3,
+        "columns_mobile": "2",
+        "column_gap_desktop": 5,
+        "row_gap_desktop": 20,
+        "column_gap_mobile": 5,
+        "row_gap_mobile": 20,
+        "section_width": "constrict",
+        "content_width": 12,
+        "content_position": "center",
+        "content_alignment": "left",
+        "heading": "Day to Night",
+        "heading_size": "h3",
+        "text": "<p>I gioielli da vivere senza programmi o regole. Scopri i dettagli.</p>",
+        "text_size": "body-fs-sm",
+        "btn_label": "Scopri di più",
+        "btn_url": "shopify://collections/day-to-night",
+        "btn_style": "line",
+        "btn_icon": true
       }
     },
     "banner_qJTiPR": {
